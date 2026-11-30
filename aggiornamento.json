@@ -1,6 +1,6 @@
 {
-  "build": 49,
-  "version": "13.5",
-  "message": "Indietro ripercorre ogni schermata aperta e nuovo pulsante Home per tornare subito alla schermata principale.",
+  "build": 50,
+  "version": "13.6",
+  "message": "Ogni voce del menu verticale apre il suo sottomenu: la classifica è sempre a un tocco.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
