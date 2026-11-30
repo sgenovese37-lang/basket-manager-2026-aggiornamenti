@@ -1,0 +1,1 @@
+# basket-manager-2026-aggiornamenti
