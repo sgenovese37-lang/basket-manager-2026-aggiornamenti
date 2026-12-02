@@ -1,6 +1,6 @@
 {
-  "build": 56,
-  "version": "15.1",
-  "message": "Barra del punteggio in stile TV, riquadro a ogni canestro, pedine numerate nel 2D, pagella di fine partita e lavagna con le canotte.",
+  "build": 57,
+  "version": "15.2",
+  "message": "Calendario e partite del club con una riga per incontro e gli stemmi, mercato con stelle e stemmi, rosa e profilo con stelle e condizione.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
