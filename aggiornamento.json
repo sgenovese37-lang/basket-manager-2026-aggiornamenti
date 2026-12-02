@@ -1,6 +1,6 @@
 {
-  "build": 55,
-  "version": "15.0",
-  "message": "Strutture del club, presidente e bilancio nuovi; partita in 3D con parquet lucido, ombre, luci e pubblico vero.",
+  "build": 56,
+  "version": "15.1",
+  "message": "Barra del punteggio in stile TV, riquadro a ogni canestro, pedine numerate nel 2D, pagella di fine partita e lavagna con le canotte.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
