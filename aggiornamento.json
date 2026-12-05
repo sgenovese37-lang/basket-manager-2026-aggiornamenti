@@ -1,6 +1,6 @@
 {
-  "build": 61,
-  "version": "17.0",
-  "message": "Nuovo motore di gioco: ogni attributo conta, la stanchezza pesa, le istruzioni cambiano davvero la partita e le statistiche sono come quelle della Serie A.",
+  "build": 62,
+  "version": "17.1",
+  "message": "Trattativa in due fasi (club, poi giocatore con ruolo promesso), scheda chiara per i giocatori non osservati, posta e finanze più leggibili, nomi corretti.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
