@@ -1,6 +1,6 @@
 {
-  "build": 59,
-  "version": "15.4",
-  "message": "Partita più realistica: stacchi di telecamera al cambio di possesso, velocità umane, tiri dalla zona giusta, arbitri e fischio sui falli, tiri liberi visibili, punteggio che sale canestro per canestro.",
+  "build": 60,
+  "version": "16.0",
+  "message": "Stile di gioco consigliato, finali punto a punto in diretta, vivaio con prestiti e risultati, scheda giocatore con fototessera, posta più stabile, sigla più spettacolare.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
