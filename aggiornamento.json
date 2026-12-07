@@ -1,6 +1,6 @@
 {
-  "build": 70,
-  "version": "18.4.1",
-  "message": "Correzione: rapporto sulla squadra di inizio stagione leggibile (niente più «NaN» e sigle), con reparti e consigli spiegati a parole.",
+  "build": 71,
+  "version": "19.0",
+  "message": "Nazionale da CT con partite vere, musica, giornali e social, storia del club, avversari che cambiano tattica, nuovo filmato d’apertura, telecamera TV a bordo campo, Mercato e Scouting più chiari.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
