@@ -1,6 +1,6 @@
 {
-  "build": 65,
-  "version": "17.4",
-  "message": "Salvataggi: pulsante 💾 sempre visibile, 6 slot, salvi anche durante la partita ed elimini gli slot. Corretto il caricamento degli slot.",
+  "build": 66,
+  "version": "18.0",
+  "message": "Carriera in Eurolega (licenze, inviti per scudetto ed EuroCup, premi), lista di inizio stagione con discorso alla squadra, suoni della partita.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
