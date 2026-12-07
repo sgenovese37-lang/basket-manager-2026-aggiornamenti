@@ -1,6 +1,6 @@
 {
-  "build": 69,
-  "version": "18.4",
-  "message": "Tesseramento secondo le regole FIP (28 febbraio, nulla osta, sostituto per infortunio), dirigenza più esigente (monte ingaggi, filosofia, valutazioni, ultimatum, giudice sportivo) e crescita dei giovani realistica.",
+  "build": 70,
+  "version": "18.4.1",
+  "message": "Correzione: rapporto sulla squadra di inizio stagione leggibile (niente più «NaN» e sigle), con reparti e consigli spiegati a parole.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
