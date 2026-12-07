@@ -1,6 +1,6 @@
 {
-  "build": 74,
-  "version": "19.3",
-  "message": "Panchina e tribuna rispettate in partita: chi è in tribuna non gioca, chi metti in panchina nella rotazione entra davvero.",
+  "build": 75,
+  "version": "19.4",
+  "message": "Referto chiaro: la Tattica mostra chi resta fuori referto (con il 5+5 ne vanno 10 più i giovani formati) e permette di passare al 6+6.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
