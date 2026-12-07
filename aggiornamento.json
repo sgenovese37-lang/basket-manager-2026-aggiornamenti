@@ -1,6 +1,6 @@
 {
-  "build": 66,
-  "version": "18.0",
-  "message": "Carriera in Eurolega (licenze, inviti per scudetto ed EuroCup, premi), lista di inizio stagione con discorso alla squadra, suoni della partita.",
+  "build": 67,
+  "version": "18.2",
+  "message": "Spogliatoio vivo (carattere in 5 tratti, gruppetti con leader, scontenti, eventi da decidere, armonia) e scouting realistico (osservatori con nome, giudizio e zona, voto A–E).",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
