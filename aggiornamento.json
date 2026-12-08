@@ -1,6 +1,6 @@
 {
-  "build": 76,
-  "version": "19.5",
-  "message": "Giocatore consigliato: gli osservatori ti segnalano da soli chi merita attenzione. Corretto il pulsante «Lascialo crescere».",
+  "build": 77,
+  "version": "19.6",
+  "message": "Formazione da schierare: il giorno prima di ogni partita quintetto e panchina si svuotano e scegli tu titolari, panchina e ordine dei cambi.",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
