@@ -1,6 +1,6 @@
 {
-  "build": 78,
-  "version": "19.7",
-  "message": "Mercato chiaro: «Svincolati» e «In vendita» mostrano sempre tutti i giocatori, con il totale e i filtri per ruolo.",
+  "build": 79,
+  "version": "19.8",
+  "message": "Nuovo foglio d’offerta come nei gestionali mobili: offerta al club e contratto al giocatore in un’unica schermata chiara, con consigli e «Suggerisci condizioni».",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
