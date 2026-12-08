@@ -1,6 +1,6 @@
 {
-  "build": 75,
-  "version": "19.4",
-  "message": "Referto chiaro: la Tattica mostra chi resta fuori referto (con il 5+5 ne vanno 10 più i giovani formati) e permette di passare al 6+6.",
+  "build": 76,
+  "version": "19.5",
+  "message": "Giocatore consigliato: gli osservatori ti segnalano da soli chi merita attenzione. Corretto il pulsante «Lascialo crescere».",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
 }
