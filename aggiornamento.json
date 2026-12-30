@@ -1,11 +1,11 @@
 {
-  "build": 82,
-  "version": "20.1",
-  "message": "Arriva Basket Manager 2026 per PC (Windows): grafica da computer, partita a tutto schermo e aggiornamenti automatici",
+  "build": 83,
+  "version": "20.2",
+  "message": "Versione per PC: nuovo carattere da computer (Titillium Web), pulsanti e tabelle più leggibili",
   "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk",
   "pc": {
-    "build": 82,
-    "version": "20.1",
+    "build": 83,
+    "version": "20.2",
     "manifest": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/pc/aggiornamento-pc.json",
     "download": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026-PC.zip"
   }
