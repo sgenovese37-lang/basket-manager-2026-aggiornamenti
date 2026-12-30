@@ -1,6 +1,12 @@
 {
-  "build": 81,
-  "version": "20.0",
-  "message": "Riunione dello staff, infermeria, centro dati, confronto fra giocatori e panchine libere",
-  "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk"
+  "build": 82,
+  "version": "20.1",
+  "message": "Arriva Basket Manager 2026 per PC (Windows): grafica da computer, partita a tutto schermo e aggiornamenti automatici",
+  "downloadUrl": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026.apk",
+  "pc": {
+    "build": 82,
+    "version": "20.1",
+    "manifest": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/pc/aggiornamento-pc.json",
+    "download": "https://raw.githubusercontent.com/sgenovese37-lang/basket-manager-2026-aggiornamenti/main/Basket-Manager-2026-PC.zip"
+  }
 }
